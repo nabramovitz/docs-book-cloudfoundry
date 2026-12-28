@@ -81,6 +81,17 @@ The Stratos documentation is at [cloudfoundry.github.io/stratos](https://cloudfo
 
 The pages are Markdown in the `docs` directory, next to the code, and are built with Docusaurus. The site is meant to move to `stratos.cloudfoundry.org` once that address is set up ([workflow](https://github.com/cloudfoundry/stratos/blob/e22395c3cd74d6cd72a8f9a9364050f4bb317639/.github/workflows/website-deploy.yml#L3-L8)).
 
+## Size of the published site
+
+| Part of `docs.cloudfoundry.org` | Size | Files |
+|---------------------------------|------|-------|
+| Documentation book | 29 MB | 428 |
+| UAA API reference, 179 versions | 357 MB | 2,349 |
+
+The book was measured on 2026-12-28 by adding up every file that can be reached from the home page. The UAA reference is the size of its `gh-pages` branch. A new version of it adds about 2.5 MB, and UAA has had 24 to 26 releases a year since 2023, so it grows by about 60 MB a year. The CredHub reference is not included; its main page is 0.3 MB.
+
+For comparison, a site on GitHub Pages can be 1 GB at most, on every GitHub plan ([GitHub documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)).
+
 ## Still open
 
 - Who publishes the CredHub API reference, and how.
