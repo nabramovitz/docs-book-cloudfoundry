@@ -2,7 +2,7 @@
 
 Status: draft, incomplete — covers what is known as of 2026-12-28
 
-This list answers one question: which repositories feed the public Cloud Foundry documentation, which part of the site does each one supply, and how is it published? The proposal to modernize the documentation ([community RFC #1642](https://github.com/cloudfoundry/community/pull/1642)) asks for this list before any content moves. The documentation book, the UAA API reference, and the CredHub API reference are in that proposal's scope. The tutorials are listed too, because the Docs Working Group owns them, but the proposal does not mention them.
+This list answers one question: which repositories feed the public Cloud Foundry documentation, which part of the site does each one supply, and how is it published? The proposal to modernize the documentation ([community RFC #1642](https://github.com/cloudfoundry/community/pull/1642)) asks for this list before any content moves. The documentation book, the UAA API reference, and the CredHub API reference are in that proposal's scope. The tutorials, the BOSH documentation, and the Stratos documentation are listed too, because they are also public Cloud Foundry documentation, but the proposal does not mention them.
 
 ## Documentation book
 
@@ -58,6 +58,28 @@ The tutorials are at `tutorials.cloudfoundry.org`, a separate site. The Docs Wor
 The landing page is plain HTML. The other three are written in Markdown and built with Hugo. Each repository has a `deploy.sh` script that publishes its part of the site as a Cloud Foundry application. None of them contains a pipeline that runs the script.
 
 The same area includes [edx](https://github.com/cloudfoundry/edx), the source of a course published on edX, and several sample applications.
+
+## BOSH documentation
+
+The BOSH documentation is at `bosh.io/docs`, a separate site. The Foundational Infrastructure Working Group owns these repositories ([site](https://github.com/cloudfoundry/community/blob/133a9ce4a350d56d8bd1020ffba8083c84d2f566/toc/working-groups/foundational-infrastructure.md?plain=1#L323), [content](https://github.com/cloudfoundry/community/blob/133a9ce4a350d56d8bd1020ffba8083c84d2f566/toc/working-groups/foundational-infrastructure.md?plain=1#L341)).
+
+| Repository | URL path | Pages |
+|------------|----------|-------|
+| [bosh-io-web](https://github.com/cloudfoundry/bosh-io-web) | `/` (redirects to `/docs/`), and the lists of releases and stemcells | None; it is the web application |
+| [docs-bosh](https://github.com/cloudfoundry/docs-bosh) | `/docs/` | 223 |
+| [bpm-release](https://github.com/cloudfoundry/bpm-release) | `/docs/bpm/` | 7 |
+
+The pages are Markdown, built with MkDocs and the Material theme. The BPM pages come from a Git submodule in `docs-bosh`.
+
+## Stratos documentation
+
+The Stratos documentation is at [cloudfoundry.github.io/stratos](https://cloudfoundry.github.io/stratos/), a separate site. The App Runtime Interfaces Working Group owns the repository ([charter](https://github.com/cloudfoundry/community/blob/133a9ce4a350d56d8bd1020ffba8083c84d2f566/toc/working-groups/app-runtime-interfaces.md?plain=1#L437)).
+
+| Repository | URL path | Pages |
+|------------|----------|-------|
+| [stratos](https://github.com/cloudfoundry/stratos) | `/stratos/` | 60 |
+
+The pages are Markdown in the `docs` directory, next to the code, and are built with Docusaurus. The site is meant to move to `stratos.cloudfoundry.org` once that address is set up ([workflow](https://github.com/cloudfoundry/stratos/blob/e22395c3cd74d6cd72a8f9a9364050f4bb317639/.github/workflows/website-deploy.yml#L3-L8)).
 
 ## Still open
 
