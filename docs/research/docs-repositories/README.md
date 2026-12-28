@@ -98,4 +98,4 @@ For comparison, a site on GitHub Pages can be 1 GB at most, on every GitHub plan
 - Whether the tutorials move with the rest of the documentation, and who publishes them today.
 - Where [docs-dotnet-core-tutorial](https://github.com/cloudfoundry/docs-dotnet-core-tutorial) is published. The Docs Working Group owns it, but it is not part of the book and no page in the book links to it.
 - Which documentation in other repositories belongs with the public documentation. Pages in the book link to documentation kept with the code, for example in [java-buildpack](https://github.com/cloudfoundry/java-buildpack/tree/main/docs), [uaa](https://github.com/cloudfoundry/uaa/tree/develop/docs), and [cf-networking-release](https://github.com/cloudfoundry/cf-networking-release/tree/develop/docs). The working group that owns each repository decides.
-- Which working group knows the subject of each section of the book.
+- Which working group knows the subject of each section of the book. [A proposal](section-owners.md) is ready for the working groups to check.
