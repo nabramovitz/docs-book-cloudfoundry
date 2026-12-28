@@ -26,3 +26,4 @@ Each research topic gets its own directory, `docs/research/<topic>/`, with a `RE
 
 | Topic | Question | Status |
 |-------|----------|--------|
+| [Repositories that feed the public documentation](docs-repositories/README.md) | Which repositories feed the public documentation, and how is each one published? | Draft |
