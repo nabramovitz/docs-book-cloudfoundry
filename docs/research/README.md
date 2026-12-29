@@ -26,3 +26,4 @@ Each research topic gets its own directory, `docs/research/<topic>/`, with a `RE
 
 | Topic | Question | Status |
 |-------|----------|--------|
+| [PoC comparison](poc-comparison/README.md) | How do the two proofs of concept for the documentation stack compare? | Draft |
